@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Skillora - an online learning platform landing page.">
+<title>Skillora | Online Learning Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" id="top">Skill<span>ora</span></a>
+  <nav aria-label="Primary navigation">
+    <ul class="nav-list">
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="auth">
+    <a class="btn btn-outline" href="#contact">Login</a>
+    <a class="btn" href="#pricing">Sign Up</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-text">
+      <h1 id="hero-title">Unlock Your Potential with Online Learning</h1>
+      <p>Join thousands of learners and access top-rated courses from expert instructors. Learn anytime, anywhere.</p>
+      <form class="hero-search" role="search" action="#courses">
+        <label for="q" class="sr-only">Search courses</label>
+        <input id="q" type="search" placeholder="What do you want to learn?">
+        <button class="btn" type="submit">Find Courses</button>
+      </form>
+    </div>
+    <img src="images/hero.svg" alt="Illustration of a learning dashboard on a laptop" width="480" height="360">
+  </section>
+
+  <section id="categories" class="section" aria-labelledby="cat-title">
+    <h2 id="cat-title">Popular Categories</h2>
+    <ul class="cat-grid">
+      <li><a href="#courses"><span aria-hidden="true">💻</span>Development</a></li>
+      <li><a href="#courses"><span aria-hidden="true">🎨</span>Design</a></li>
+      <li><a href="#courses"><span aria-hidden="true">📈</span>Business</a></li>
+      <li><a href="#courses"><span aria-hidden="true">🗣️</span>Languages</a></li>
+      <li><a href="#courses"><span aria-hidden="true">🎵</span>Music</a></li>
+      <li><a href="#courses"><span aria-hidden="true">🔬</span>Science</a></li>
+    </ul>
+  </section>
+
+  <section id="courses" class="section alt" aria-labelledby="course-title">
+    <div class="section-head">
+      <h2 id="course-title">Featured Courses</h2>
+      <form class="filters" aria-label="Course filters">
+        <label>Level
+          <select><option>All</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+        </label>
+        <label>Price
+          <select><option>All</option><option>Free</option><option>Paid</option></select>
+        </label>
+        <label class="check"><input type="checkbox"> Certificate</label>
+      </form>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <img src="images/course-web.svg" alt="Web development course banner" loading="lazy">
+        <div class="card-body"><h3>Modern Web Development Bootcamp</h3><p class="meta">★ 4.8 · 42 hrs · Beginner</p><p class="price">$49</p><a class="btn btn-sm" href="#pricing">Enroll</a></div>
+      </article>
+      <article class="card">
+        <img src="images/course-design.svg" alt="Graphic design course banner" loading="lazy">
+        <div class="card-body"><h3>Graphic Design Masterclass</h3><p class="meta">★ 4.5 · 28 hrs · Intermediate</p><p class="price">$39</p><a class="btn btn-sm" href="#pricing">Enroll</a></div>
+      </article>
+      <article class="card">
+        <img src="images/course-data.svg" alt="Data analytics course banner" loading="lazy">
+        <div class="card-body"><h3>Data Analytics Fundamentals</h3><p class="meta">★ 4.7 · 35 hrs · Beginner</p><p class="price">$44</p><a class="btn btn-sm" href="#pricing">Enroll</a></div>
+      </article>
+      <article class="card">
+        <img src="images/course-business.svg" alt="Business strategy course banner" loading="lazy">
+        <div class="card-body"><h3>Business Strategy Essentials</h3><p class="meta">★ 4.6 · 20 hrs · Advanced</p><p class="price">Free</p><a class="btn btn-sm" href="#pricing">Enroll</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="testimonials" class="section" aria-labelledby="test-title">
+    <h2 id="test-title">What Our Learners Say</h2>
+    <div class="card-grid three">
+      <article class="quote"><img src="images/avatar1.svg" alt="Portrait of learner Aarav" width="64" height="64"><blockquote>“The projects were practical and I landed my first internship.”</blockquote><p><strong>Aarav S.</strong></p></article>
+      <article class="quote"><img src="images/avatar2.svg" alt="Portrait of learner Meera" width="64" height="64"><blockquote>“Clear lessons and great instructors. Learned at my own pace.”</blockquote><p><strong>Meera K.</strong></p></article>
+      <article class="quote"><img src="images/avatar3.svg" alt="Portrait of learner Rohan" width="64" height="64"><blockquote>“Best value for money. The certificate helped my resume.”</blockquote><p><strong>Rohan P.</strong></p></article>
+    </div>
+  </section>
+
+  <section id="pricing" class="section alt" aria-labelledby="price-title">
+    <h2 id="price-title">Simple, Transparent Pricing</h2>
+    <div class="card-grid three">
+      <article class="plan"><h3>Basic</h3><p class="amount">$0<small>/mo</small></p>
+        <ul><li>Access to free courses</li><li>Community forum</li><li>Limited quizzes</li></ul><a class="btn btn-outline" href="#contact">Get Started</a></article>
+      <article class="plan featured"><h3>Pro</h3><p class="amount">$19<small>/mo</small></p>
+        <ul><li>All courses unlocked</li><li>Certificates</li><li>Downloadable resources</li></ul><a class="btn" href="#contact">Choose Pro</a></article>
+      <article class="plan"><h3>Team</h3><p class="amount">$49<small>/mo</small></p>
+        <ul><li>Up to 10 learners</li><li>Progress dashboard</li><li>Priority support</li></ul><a class="btn btn-outline" href="#contact">Contact Sales</a></article>
+    </div>
+  </section>
+
+  <section id="contact" class="section" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact Us</h2>
+    <form class="contact-form" action="#" method="post">
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" placeholder="Your name" required>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" required>
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic"><option>General enquiry</option><option>Course support</option><option>Billing</option></select>
+      <label for="msg">Message</label>
+      <textarea id="msg" name="msg" rows="4" placeholder="How can we help?" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="foot-top">
+    <p class="brand light">Skill<span>ora</span></p>
+    <ul class="foot-links">
+      <li><a href="mailto:hello@skillora.example">hello@skillora.example</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+    </ul>
+    <ul class="social">
+      <li><a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M22 5.8c-.7.3-1.5.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7A11.6 11.6 0 0 1 3.4 4.500a4.100 4.100 0 0 0 1.300 5.500c-.7 0-1.300-.2-1.900-.5 0 2 1.400 3.700 3.300 4.100-.6.200-1.200.2-1.800.1.500 1.600 2 2.800 3.800 2.800A8.300 8.300 0 0 1 2 18.300 11.600 11.600 0 0 0 8.300 20c7.500 0 11.700-6.300 11.700-11.700v-.5c.8-.6 1.500-1.300 2-2z"/></svg></a></li>
+      <li><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4.500 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3 9h3v12H3zm6 0h3v1.700c.5-1 1.800-2 3.600-2 3.400 0 4.400 2.200 4.400 5.300V21h-3v-6c0-1.500-.3-2.800-2-2.800s-2 1.300-2 2.800v6H9z"/></svg></a></li>
+      <li><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M21.600 7.200a2.500 2.500 0 0 0-1.800-1.800C18.200 5 12 5 12 5s-6.200 0-7.800.4A2.500 2.500 0 0 0 2.400 7.200C2 8.800 2 12 2 12s0 3.200.4 4.800a2.500 2.500 0 0 0 1.800 1.800C5.800 19 12 19 12 19s6.200 0 7.800-.4a2.500 2.500 0 0 0 1.800-1.800c.4-1.600.4-4.800.4-4.800s0-3.200-.4-4.800zM10 15V9l5 3z"/></svg></a></li>
+    </ul>
+  </div>
+  <p class="copy">© 2026 Skillora. Capstone project by Harshit Tiwari (Roll No. 2601060188).</p>
+</footer>
+</body>
+</html>
